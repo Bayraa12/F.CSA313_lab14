@@ -1,0 +1,53 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/ell/lab14-ai-qa/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/ell/lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 44 items
+
+tests_ai/test_validators.py::test_email_valid[a@b.co] PASSED             [  2%]
+tests_ai/test_validators.py::test_email_valid[demo@domain.example] PASSED [  4%]
+tests_ai/test_validators.py::test_email_valid[a.b@domain.example] PASSED [  6%]
+tests_ai/test_validators.py::test_email_valid[a@sub.domain.example] PASSED [  9%]
+tests_ai/test_validators.py::test_email_valid[a@test.example] PASSED     [ 11%]
+tests_ai/test_validators.py::test_email_valid[a@test.com.invalid] PASSED [ 13%]
+tests_ai/test_validators.py::test_email_without_at_sign[] PASSED         [ 15%]
+tests_ai/test_validators.py::test_email_without_at_sign[abc] PASSED      [ 18%]
+tests_ai/test_validators.py::test_email_without_at_sign[a.example] PASSED [ 20%]
+tests_ai/test_validators.py::test_email_multiple_at_signs[a@@b.example] PASSED [ 22%]
+tests_ai/test_validators.py::test_email_multiple_at_signs[a@b@c.example] PASSED [ 25%]
+tests_ai/test_validators.py::test_email_domain_without_dot[a@b] PASSED   [ 27%]
+tests_ai/test_validators.py::test_email_domain_without_dot[a.b@c] PASSED [ 29%]
+tests_ai/test_validators.py::test_email_domain_without_dot[a@] PASSED    [ 31%]
+tests_ai/test_validators.py::test_email_empty_local_part[@b.example] PASSED [ 34%]
+tests_ai/test_validators.py::test_email_forbidden_domain[a@test.com] PASSED [ 36%]
+tests_ai/test_validators.py::test_email_forbidden_domain[a.b@test.com] PASSED [ 38%]
+tests_ai/test_validators.py::test_email_only_at_sign PASSED              [ 40%]
+tests_ai/test_validators.py::test_password_weak[] PASSED                 [ 43%]
+tests_ai/test_validators.py::test_password_weak[a] PASSED                [ 45%]
+tests_ai/test_validators.py::test_password_weak[7] PASSED                [ 47%]
+tests_ai/test_validators.py::test_password_weak[!] PASSED                [ 50%]
+tests_ai/test_validators.py::test_password_weak[abcdefg] PASSED          [ 52%]
+tests_ai/test_validators.py::test_password_weak[1234567] PASSED          [ 54%]
+tests_ai/test_validators.py::test_password_weak[!!!!!!!] PASSED          [ 56%]
+tests_ai/test_validators.py::test_password_weak[abc1234] PASSED          [ 59%]
+tests_ai/test_validators.py::test_password_weak[a1!!!!!] PASSED          [ 61%]
+tests_ai/test_validators.py::test_password_medium[abcdefgh] PASSED       [ 63%]
+tests_ai/test_validators.py::test_password_medium[ABCDEFGH] PASSED       [ 65%]
+tests_ai/test_validators.py::test_password_medium[12345678] PASSED       [ 68%]
+tests_ai/test_validators.py::test_password_medium[!!!!????] PASSED       [ 70%]
+tests_ai/test_validators.py::test_password_medium[a!!!!!!!] PASSED       [ 72%]
+tests_ai/test_validators.py::test_password_medium[1!!!!!!!] PASSED       [ 75%]
+tests_ai/test_validators.py::test_password_medium[abcdefghi] PASSED      [ 77%]
+tests_ai/test_validators.py::test_password_medium[123456789] PASSED      [ 79%]
+tests_ai/test_validators.py::test_password_medium[!!!!!!!!!] PASSED      [ 81%]
+tests_ai/test_validators.py::test_password_medium[pw9] PASSED            [ 84%]
+tests_ai/test_validators.py::test_password_strong[abcdefg1] PASSED       [ 86%]
+tests_ai/test_validators.py::test_password_strong[1abcdefg] PASSED       [ 88%]
+tests_ai/test_validators.py::test_password_strong[A1234567] PASSED       [ 90%]
+tests_ai/test_validators.py::test_password_strong[a1!!!!!!] PASSED       [ 93%]
+tests_ai/test_validators.py::test_password_strong[1!!!!!!A] PASSED       [ 95%]
+tests_ai/test_validators.py::test_password_strong[abcdefg12] PASSED      [ 97%]
+tests_ai/test_validators.py::test_password_strong[pw6] PASSED            [100%]
+
+============================== 44 passed in 0.06s ==============================

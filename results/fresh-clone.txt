@@ -1,0 +1,216 @@
+=== Fresh clone ===
+Cloning into '/tmp/lab14-verify-ia1aimkx/lab14-ai-qa'...
+bdb14ea7f3816d6b0b44a4e917416a42b0474a36
+=== Python environment ===
+Collecting pytest==9.2.0
+  Using cached pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting iniconfig>=2 (from pytest==9.2.0)
+  Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest==9.2.0)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest==9.2.0)
+  Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest==9.2.0)
+  Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Using cached pytest-9.2.0-py3-none-any.whl (411 kB)
+Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+Successfully installed iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0
+Python 3.12.3
+pytest 9.2.0
+=== pytest -v ===
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /tmp/lab14-verify-ia1aimkx/lab14-ai-qa/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/lab14-verify-ia1aimkx/lab14-ai-qa
+configfile: pyproject.toml
+testpaths: tests_ai, test_check_staff.py
+collecting ... collected 62 items
+
+tests_ai/test_validators.py::test_email_valid[a@b.co] PASSED             [  1%]
+tests_ai/test_validators.py::test_email_valid[demo@domain.example] PASSED [  3%]
+tests_ai/test_validators.py::test_email_valid[a.b@domain.example] PASSED [  4%]
+tests_ai/test_validators.py::test_email_valid[a@sub.domain.example] PASSED [  6%]
+tests_ai/test_validators.py::test_email_valid[a@test.example] PASSED     [  8%]
+tests_ai/test_validators.py::test_email_valid[a@test.com.invalid] PASSED [  9%]
+tests_ai/test_validators.py::test_email_without_at_sign[] PASSED         [ 11%]
+tests_ai/test_validators.py::test_email_without_at_sign[abc] PASSED      [ 12%]
+tests_ai/test_validators.py::test_email_without_at_sign[a.example] PASSED [ 14%]
+tests_ai/test_validators.py::test_email_multiple_at_signs[a@@b.example] PASSED [ 16%]
+tests_ai/test_validators.py::test_email_multiple_at_signs[a@b@c.example] PASSED [ 17%]
+tests_ai/test_validators.py::test_email_domain_without_dot[a@b] PASSED   [ 19%]
+tests_ai/test_validators.py::test_email_domain_without_dot[a.b@c] PASSED [ 20%]
+tests_ai/test_validators.py::test_email_domain_without_dot[a@] PASSED    [ 22%]
+tests_ai/test_validators.py::test_email_empty_local_part[@b.example] PASSED [ 24%]
+tests_ai/test_validators.py::test_email_forbidden_domain[a@test.com] PASSED [ 25%]
+tests_ai/test_validators.py::test_email_forbidden_domain[a.b@test.com] PASSED [ 27%]
+tests_ai/test_validators.py::test_email_only_at_sign PASSED              [ 29%]
+tests_ai/test_validators.py::test_password_weak[] PASSED                 [ 30%]
+tests_ai/test_validators.py::test_password_weak[a] PASSED                [ 32%]
+tests_ai/test_validators.py::test_password_weak[7] PASSED                [ 33%]
+tests_ai/test_validators.py::test_password_weak[!] PASSED                [ 35%]
+tests_ai/test_validators.py::test_password_weak[abcdefg] PASSED          [ 37%]
+tests_ai/test_validators.py::test_password_weak[1234567] PASSED          [ 38%]
+tests_ai/test_validators.py::test_password_weak[!!!!!!!] PASSED          [ 40%]
+tests_ai/test_validators.py::test_password_weak[abc1234] PASSED          [ 41%]
+tests_ai/test_validators.py::test_password_weak[a1!!!!!] PASSED          [ 43%]
+tests_ai/test_validators.py::test_password_medium[abcdefgh] PASSED       [ 45%]
+tests_ai/test_validators.py::test_password_medium[ABCDEFGH] PASSED       [ 46%]
+tests_ai/test_validators.py::test_password_medium[12345678] PASSED       [ 48%]
+tests_ai/test_validators.py::test_password_medium[!!!!????] PASSED       [ 50%]
+tests_ai/test_validators.py::test_password_medium[a!!!!!!!] PASSED       [ 51%]
+tests_ai/test_validators.py::test_password_medium[1!!!!!!!] PASSED       [ 53%]
+tests_ai/test_validators.py::test_password_medium[abcdefghi] PASSED      [ 54%]
+tests_ai/test_validators.py::test_password_medium[123456789] PASSED      [ 56%]
+tests_ai/test_validators.py::test_password_medium[!!!!!!!!!] PASSED      [ 58%]
+tests_ai/test_validators.py::test_password_medium[pw9] PASSED            [ 59%]
+tests_ai/test_validators.py::test_password_strong[abcdefg1] PASSED       [ 61%]
+tests_ai/test_validators.py::test_password_strong[1abcdefg] PASSED       [ 62%]
+tests_ai/test_validators.py::test_password_strong[A1234567] PASSED       [ 64%]
+tests_ai/test_validators.py::test_password_strong[a1!!!!!!] PASSED       [ 66%]
+tests_ai/test_validators.py::test_password_strong[1!!!!!!A] PASSED       [ 67%]
+tests_ai/test_validators.py::test_password_strong[abcdefg12] PASSED      [ 69%]
+tests_ai/test_validators.py::test_password_strong[pw6] PASSED            [ 70%]
+test_check_staff.py::test_u1_exact_duplicate_is_found PASSED             [ 72%]
+test_check_staff.py::test_u1_clean_rows_have_no_duplicates PASSED        [ 74%]
+test_check_staff.py::test_u2_conflicting_staff_id_is_found PASSED        [ 75%]
+test_check_staff.py::test_u2_same_person_is_not_an_id_conflict PASSED    [ 77%]
+test_check_staff.py::test_completeness_finds_required_and_optional_placeholders PASSED [ 79%]
+test_check_staff.py::test_completeness_allows_unfilled_optional_fields PASSED [ 80%]
+test_check_staff.py::test_completeness_recognizes_whitespace_and_literal_placeholders PASSED [ 82%]
+test_check_staff.py::test_validity_detects_wrong_formats_and_future_hire PASSED [ 83%]
+test_check_staff.py::test_validity_accepts_clean_values_and_hire_date_at_as_of PASSED [ 85%]
+test_check_staff.py::test_validity_rejects_non_iso_date_and_invalid_email PASSED [ 87%]
+test_check_staff.py::test_consistency_detects_homoglyph_spacing_and_categories PASSED [ 88%]
+test_check_staff.py::test_consistency_accepts_cyrillic_and_hyphenated_name PASSED [ 90%]
+test_check_staff.py::test_accuracy_detects_unknown_unit_and_mismatched_name PASSED [ 91%]
+test_check_staff.py::test_accuracy_accepts_matching_reference PASSED     [ 93%]
+test_check_staff.py::test_timeliness_detects_stale_record PASSED         [ 95%]
+test_check_staff.py::test_timeliness_accepts_exact_boundary_and_newer PASSED [ 96%]
+test_check_staff.py::test_timeliness_does_not_count_invalid_date_again PASSED [ 98%]
+test_check_staff.py::test_k_anonymity_finds_only_unique_quasi_identifier PASSED [100%]
+
+============================== 62 passed in 0.07s ==============================
+=== npm ci ===
+v22.24.0
+
+added 3 packages, and audited 4 packages in 412ms
+
+found 0 vulnerabilities
+Version 1.62.1
+=== npx playwright test ===
+
+Running 3 tests using 1 worker
+
+  ✓  1 [chromium] › tests_pw/login.spec.ts:12:5 › id локатор — demo-v1.html (601ms)
+  ✓  2 [chromium] › tests_pw/login.spec.ts:18:5 › self-healing локатор — demo-v2.html (142ms)
+  ✓  3 [chromium] › tests_pw/login.spec.ts:27:5 › семантик локатор — demo-v1.html (118ms)
+
+  3 passed (1.9s)
+=== Synthetic data ===
+Файл: users.csv
+Өгөгдлийн мөр: 20
+Нийт асуудал: 0
+=== Staff data quality ===
+
+== Uniqueness ==
+  Мөр 104: U1 яг ижил мөр
+  Мөр 117: U2 staff_id өөр хүнд давхар олгогдсон
+  Мөр 144: U2 staff_id өөр хүнд давхар олгогдсон
+  Мөр 165: U1 яг ижил мөр
+  Мөр 227: U1 яг ижил мөр
+  Мөр 238: U2 staff_id өөр хүнд давхар олгогдсон
+  Мөр 241: U2 staff_id өөр хүнд давхар олгогдсон
+  Мөр 242: U1 яг ижил мөр
+  Мөр 275: U1 яг ижил мөр
+  Мөр 292: U1 яг ижил мөр
+
+== Completeness ==
+  Мөр 29: C1 email шаардлагатай утга дутуу
+  Мөр 53: C2 room орлуулагч утга
+  Мөр 56: C1 email шаардлагатай утга дутуу
+  Мөр 66: C1 email шаардлагатай утга дутуу
+  Мөр 69: C1 email шаардлагатай утга дутуу
+  Мөр 85: C2 ext_phone орлуулагч утга
+  Мөр 91: C2 room орлуулагч утга
+  Мөр 94: C2 ext_phone орлуулагч утга
+  Мөр 95: C2 room орлуулагч утга
+  Мөр 105: C1 email шаардлагатай утга дутуу
+  Мөр 141: C1 email шаардлагатай утга дутуу
+  Мөр 143: C1 email шаардлагатай утга дутуу
+  Мөр 152: C2 room орлуулагч утга
+  Мөр 160: C1 email шаардлагатай утга дутуу
+  Мөр 199: C2 room орлуулагч утга
+  Мөр 219: C2 room орлуулагч утга
+  Мөр 233: C2 ext_phone орлуулагч утга
+  Мөр 259: C2 room орлуулагч утга
+
+== Validity ==
+  Мөр 20: V2 email формат буюу нэгээс олон хаяг
+  Мөр 46: V5 hire_date формат эсвэл ирээдүйн огноо
+  Мөр 58: V5 hire_date формат эсвэл ирээдүйн огноо
+  Мөр 72: V2 email формат буюу нэгээс олон хаяг
+  Мөр 97: V2 email формат буюу нэгээс олон хаяг
+  Мөр 113: V2 email формат буюу нэгээс олон хаяг
+  Мөр 125: V2 email формат буюу нэгээс олон хаяг
+  Мөр 147: V5 hire_date формат эсвэл ирээдүйн огноо
+  Мөр 151: V2 email формат буюу нэгээс олон хаяг
+  Мөр 163: V2 email формат буюу нэгээс олон хаяг
+  Мөр 243: V2 email формат буюу нэгээс олон хаяг
+  Мөр 270: V2 email формат буюу нэгээс олон хаяг
+  Мөр 274: V5 hire_date формат эсвэл ирээдүйн огноо
+  Мөр 295: V5 hire_date формат эсвэл ирээдүйн огноо
+
+== Consistency ==
+  Мөр 14: S1 firstname кирилл бус тэмдэгт
+  Мөр 38: S2 firstname илүү зай
+  Мөр 55: S2 lastname илүү зай
+  Мөр 74: S1 firstname кирилл бус тэмдэгт
+  Мөр 76: S4 education стандарт ангилал биш
+  Мөр 99: S1 firstname кирилл бус тэмдэгт
+  Мөр 100: S2 firstname илүү зай
+  Мөр 102: S2 lastname илүү зай
+  Мөр 118: S1 firstname кирилл бус тэмдэгт
+  Мөр 122: S4 education стандарт ангилал биш
+  Мөр 130: S4 education стандарт ангилал биш
+  Мөр 172: S2 firstname илүү зай
+  Мөр 182: S4 education стандарт ангилал биш
+  Мөр 186: S1 lastname кирилл бус тэмдэгт
+  Мөр 218: S2 lastname илүү зай
+  Мөр 225: S4 education стандарт ангилал биш
+  Мөр 229: S4 education стандарт ангилал биш
+  Мөр 262: S1 firstname кирилл бус тэмдэгт
+  Мөр 288: S2 lastname илүү зай
+
+== Accuracy ==
+  Мөр 36: A2 unit_name лавлахтай зөрсөн
+  Мөр 121: A2 unit_name лавлахтай зөрсөн
+  Мөр 149: A2 unit_name лавлахтай зөрсөн
+  Мөр 194: A2 unit_name лавлахтай зөрсөн
+  Мөр 231: A2 unit_name лавлахтай зөрсөн
+
+== Timeliness ==
+  Мөр 16: T1 updated_at 2024-09-01-ээс өмнөх
+  Мөр 21: T1 updated_at 2024-09-01-ээс өмнөх
+  Мөр 30: T1 updated_at 2024-09-01-ээс өмнөх
+  Мөр 191: T1 updated_at 2024-09-01-ээс өмнөх
+  Мөр 192: T1 updated_at 2024-09-01-ээс өмнөх
+  Мөр 256: T1 updated_at 2024-09-01-ээс өмнөх
+  Мөр 261: T1 updated_at 2024-09-01-ээс өмнөх
+  Мөр 282: T1 updated_at 2024-09-01-ээс өмнөх
+
+ДҮГНЭЛТ (нийт 296 мөр)
+Хэмжүүр         Зөрчилтэй мөр     Оноо
+Uniqueness                 10    96.6%
+Completeness               18    93.9%
+Validity                   14    95.3%
+Consistency                19    93.6%
+Accuracy                    5    98.3%
+Timeliness                  8    97.3%
+
+k-anonymity (unit_id, job_title, education): ганц таарах (k=1) мөр — 61
+=== Original reference data check ===
+Fresh clone verification successful.

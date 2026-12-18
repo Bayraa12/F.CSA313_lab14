@@ -1,0 +1,20 @@
+name,email,age,country,role
+Demo User 01,duplicate@example.com,25,Mongolia,tester
+Demo User 02,duplicate@example.com,32,Canada,user
+Demo User 03,invalid-email,29,Japan,user
+Demo User 04,demo04@example.com,0,Mongolia,user
+Demo User 05,demo05@example.com,120,Germany,admin
+Demo User 06,demo06@example.com,abc,France,tester
+,demo07@example.com,22,Korea,user
+Demo User 08,demo08@example.com,41,Mongolia,
+Demo User 09,demo09@example.com,27,Mongolia,user
+Demo User 10,demo10@example.com,28,Mongolia,user
+Demo User 11,demo11@example.com,29,Mongolia,user
+Demo User 12,demo12@example.com,30,Mongolia,user
+Demo User 13,demo13@example.com,31,Mongolia,user
+Demo User 14,demo14@example.com,32,Mongolia,user
+Demo User 15,demo15@example.com,33,Mongolia,user
+Demo User 16,demo16@example.com,34,Mongolia,user
+Demo User 17,demo17@example.com,35,Mongolia,user
+Demo User 18,demo18@example.com,36,Mongolia,user
+Demo User 19,demo19@example.com,37,Mongolia,user

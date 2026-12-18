@@ -1,0 +1,8 @@
+
+Running 3 tests using 1 worker
+
+  ✓  1 [chromium] › tests_pw/login.spec.ts:12:5 › id локатор — demo-v1.html (309ms)
+  ✓  2 [chromium] › tests_pw/login.spec.ts:18:5 › self-healing локатор — demo-v2.html (213ms)
+  ✓  3 [chromium] › tests_pw/login.spec.ts:27:5 › семантик локатор — demo-v1.html (198ms)
+
+  3 passed (1.4s)
